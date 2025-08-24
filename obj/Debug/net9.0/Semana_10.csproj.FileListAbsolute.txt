@@ -1,0 +1,15 @@
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\bin\Debug\net9.0\Semana_10.exe
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\bin\Debug\net9.0\Semana_10.deps.json
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\bin\Debug\net9.0\Semana_10.runtimeconfig.json
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\bin\Debug\net9.0\Semana_10.dll
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\bin\Debug\net9.0\Semana_10.pdb
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\obj\Debug\net9.0\Semana_10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\obj\Debug\net9.0\Semana_10.AssemblyInfoInputs.cache
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\obj\Debug\net9.0\Semana_10.AssemblyInfo.cs
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\obj\Debug\net9.0\Semana_10.csproj.CoreCompileInputs.cache
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\obj\Debug\net9.0\Semana_10.sourcelink.json
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\obj\Debug\net9.0\Semana_10.dll
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\obj\Debug\net9.0\refint\Semana_10.dll
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\obj\Debug\net9.0\Semana_10.pdb
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\obj\Debug\net9.0\Semana_10.genruntimeconfig.cache
+C:\Users\GABY1990\Documents\PROYECTOS\Semana_10\obj\Debug\net9.0\ref\Semana_10.dll
